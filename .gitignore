@@ -1,0 +1,9 @@
+# PyInstaller 빌드 파일 (용량이 크고 소스코드가 아니므로 제외)
+dist/
+build/
+*.spec
+__pycache__/
+
+# 개인 작업 결과물 (보안 및 용량 관리)
+*.xlsx
+*.txt
